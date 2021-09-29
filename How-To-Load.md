@@ -19,7 +19,7 @@ This is my favorite way of loading More Lights.
 
 Open your GZDoom .ini file. (gzdoom.mybadassusername.ini)
 
-Then, in the [Global.Autoload] section, type Path= and then put the path of the more lights PK3 file. 
+Then, in the [Global.Autoload] section, type Path= and then put the path of the More Lights PK3 file. 
 ![](https://i.imgur.com/EYRLqqa.png)
 
 The same methods can be used for the separate WADs.
