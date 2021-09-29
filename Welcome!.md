@@ -7,3 +7,5 @@ It adds glowing flats to most IWads as well as dynamic lighting for IWads that d
 It is currently maintained by SnakieJakie or Jakie.
 
 This wiki mainly covers troubleshooting. If you have a problem with More Lights, this wiki will probably answer it. 
+
+![](http://i.imgur.com/CC4wqBW.png)
