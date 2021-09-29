@@ -14,6 +14,8 @@ One of the features of More Lights is that is not only supports Doom, but also o
 * The Adventures Of Square (GF)
 * Chex Quest (ODL, GF)
 * Project Osiris: Alien Breed 3D for GZDoom (GF)
+* Rise Of The Wool Ball (GF, ODL)
+* Shrine 1 and 2 (GF)
 
 # Supported Mods
 
@@ -25,3 +27,4 @@ One of the features of More Lights is that is not only supports Doom, but also o
 * Ancient Aliens
 * Beautiful Doom
 * Jazz Jackrabbit Doom
+* Struggle - Antaresian Legacy
