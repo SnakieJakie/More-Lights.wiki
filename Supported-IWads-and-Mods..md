@@ -1,6 +1,6 @@
 One of the features of More Lights is that is not only supports Doom, but also other IWads and mods. Here is the Supported IWads and Mods list.
 
-### Supported IWads 
+# Supported IWads 
 (GF = Glowing Flats, ODL = Overhauled Dynamic Lighting)
 
 * Doom (ODL, GF)
@@ -15,7 +15,7 @@ One of the features of More Lights is that is not only supports Doom, but also o
 * Chex Quest (ODL, GF)
 * Project Osiris: Alien Breed 3D for GZDoom (GF)
 
-### Supported Mods
+# Supported Mods
 
 * SkullTag's stock maps
 * Back to Saturn X
