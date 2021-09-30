@@ -1,8 +1,6 @@
 # Can I use this in my own mod?
 
-Sure! But I recommend you to check out the [GLDEFS page on the ZDoom Wiki](https://zdoom.org/wiki/GLDEFS) to find out how to create dynamic lighting stuff.
-
-Sure! Post your request on the [ZDoom Forums page](https://forum.zdoom.org/viewtopic.php?f=46&t=72206) 
+Sure! But I recommend you to check out the [GLDEFS page on the ZDoom Wiki](https://zdoom.org/wiki/GLDEFS) to find out how to create dynamic lighting stuff. 
 
 # More Lights doesn't work on my GZDoom!
 
