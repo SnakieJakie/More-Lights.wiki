@@ -31,3 +31,4 @@ One of the features of More Lights is that is not only supports Doom, but also o
 
 # Contributing
 
+Have a mod that you want to see support for? Or want your mod to be supported? I'll love to hear from you! Contact me via my Discord or Twitter. 
