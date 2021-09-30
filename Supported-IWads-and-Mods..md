@@ -28,3 +28,6 @@ One of the features of More Lights is that is not only supports Doom, but also o
 * Beautiful Doom
 * Jazz Jackrabbit Doom
 * Struggle - Antaresian Legacy
+
+# Contributing
+
