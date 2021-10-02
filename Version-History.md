@@ -62,7 +62,7 @@ This was a complete overhaul of More Lights. It not only added support for Harmo
 
 Simply patch. It also added Zandronum's dynamic lighting to Strife. 
 
-[Download](https://github.com/SnakieJakie/More-Lights/releases/tag/2.1
+[Download](https://github.com/SnakieJakie/More-Lights/releases/tag/2.1)
 
 # V2.2 
 
