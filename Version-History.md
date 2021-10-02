@@ -35,7 +35,7 @@ This update added Back to Saturn X, Sunlust, and Obaddon support. This wasn't a 
 
 # V1.6 
 
-This update added support fot Ancient Aliens and OTEX texture pack. Other than that, nothing was really added in this update.
+This update added support for Ancient Aliens and OTEX texture pack. Other than that, nothing was really added in this update.
 
 [Download](https://github.com/SnakieJakie/More-Lights/releases/tag/7)
 
