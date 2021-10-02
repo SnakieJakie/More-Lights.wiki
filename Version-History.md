@@ -69,12 +69,12 @@ Simply patch. It also added Zandronum's dynamic lighting to Strife.
 Minor update mainly just for fixing FreeDoom support. (It didn't do that very well.) 
 
 
-[Download](https://github.com/SnakieJakie/More-Lights/releases/tag/2.2
+[Download](https://github.com/SnakieJakie/More-Lights/releases/tag/2.2)
 
 # V2.3 
 
 This update was a big one. It overhaul Rise Of The Wool Ball support (V2.0 removed ROWTB support.) Fixed FreeDoom support. Reformatted the PK3, allowing for dev builds. And this wiki. As of writing, this is the latest More Lights version.
-[Download](https://github.com/SnakieJakie/More-Lights/releases/tag/2.3
+[Download](https://github.com/SnakieJakie/More-Lights/releases/tag/2.3)
 
 
 
